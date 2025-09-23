@@ -4,6 +4,7 @@ import cookieParser from "cookie-parser";
 import adminUploadRoutes from "./Routes/admin.js";
 import { userUpload } from "./Controllers/userHandler.js";
 import { userUploadRouter } from "./Routes/user.js";
+import { PORT } from "./config.js";
 
 const app = e();
 export const base_url = "https://www.thanggo.com";
@@ -22,4 +23,4 @@ app.use(cookieParser());
 app.use("/user", userUploadRouter);
 app.use("/admin", adminUploadRoutes);
 
-app.listen(3002, () => console.log("listening.."));
+app.listen(PORT, () => console.log("listening.."));
