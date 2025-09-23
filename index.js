@@ -23,4 +23,4 @@ app.use(cookieParser());
 app.use("/user", userUploadRouter);
 app.use("/admin", adminUploadRoutes);
 
-app.listen(PORT, () => console.log("listening.."));
+app.listen(PORT, () => console.log("listening on port", PORT));
