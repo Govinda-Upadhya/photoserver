@@ -11,7 +11,11 @@ export const base_url = "https://www.thanggo.com";
 
 app.use(
   cors({
-    origin: ["https://www.thanggo.com", "https://thanggo.com"],
+    origin: [
+      "https://www.thanggo.com",
+      "https://thanggo.com",
+      "https://dev.thanggo.com",
+    ],
     credentials: true,
   })
 );
