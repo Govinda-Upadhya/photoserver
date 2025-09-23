@@ -4,18 +4,14 @@ import cookieParser from "cookie-parser";
 import adminUploadRoutes from "./Routes/admin.js";
 import { userUpload } from "./Controllers/userHandler.js";
 import { userUploadRouter } from "./Routes/user.js";
-import { PORT } from "./config.js";
+import { ALLOWED_ORIGINS, BASE_URL, PORT } from "./config.js";
 
 const app = e();
-export const base_url = "https://www.thanggo.com";
+export const base_url = BASE_URL;
 
 app.use(
   cors({
-    origin: [
-      "https://www.thanggo.com",
-      "https://thanggo.com",
-      "https://dev.thanggo.com",
-    ],
+    origin: ALLOWED_ORIGINS,
     credentials: true,
   })
 );
